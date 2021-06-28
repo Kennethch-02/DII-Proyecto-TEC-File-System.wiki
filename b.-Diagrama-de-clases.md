@@ -1,1 +1,1 @@
--
+![Diagrama de Clases](https://github.com/Kennethch-02/Proyecto-TEC-File-System/blob/master/Clase%20UML.png)
