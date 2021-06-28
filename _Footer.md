@@ -1,6 +1,11 @@
-# Algoritmo de huffman
+# Algoritmo de Huffman
 
-## Nodos arbol huffman
+
+## **Explicacion** 
+
+El algoritmo Huffman consiste en un algoritmo de compresión que reduce la cantidad de bits utilizados para guardar una palabra mediante una técnica de cantidad de veces que aparece un caracter y una suma atravez de un árbol binario el cual cada vez que se recorre depende del camino que  recorre para llegar a la hoja que contiene el caracter varia de 0 (izquierda), 1(derecha).
+
+## Nodos árbol Huffman
 
 `class INode
 {
