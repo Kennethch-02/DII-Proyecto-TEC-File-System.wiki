@@ -1,1 +1,2 @@
--
+-El proyecto se basa en darle solución a un sistema de almacenamiento virtual, el cual en este caso se encuentra almacenado en el sistema RAID 5, el programa principal TEC File System, cuenta con un servidor y un Controller Node, en conjunto dan funcionamiento a los Disk Nodes almacenando la información necesario en bites de los archivos almacenados, en este caso se trata de libros o archivos txt.
+-Las aplicaciones CeROBOT y CeSearch se encargan de comprobar la funcionalidad de la escritura y lectura en el sistema de almacenamiento propuesto.
